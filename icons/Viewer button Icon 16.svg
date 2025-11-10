@@ -1,0 +1,20 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Viewer button Icon 16">
+<g clip-path="url(#clip0_79_151)">
+<rect id="Rectangle 2" width="16" height="16" fill="#F4F4F4"/>
+<g id="Group 2" opacity="0.5">
+<path id="Vector" fill-rule="evenodd" clip-rule="evenodd" d="M0.5 3.90909C0.5 3.13087 1.08203 2.5 1.8 2.5H8.71717C9.27992 2.5 9.81704 2.73525 10.1986 3.14886L12.9658 6.14828C13.3093 6.52056 13.5 7.00852 13.5 7.51504V16.5909C13.5 17.3691 12.918 18 12.2 18H1.8C1.08203 18 0.5 17.3691 0.5 16.5909L0.5 3.90909Z" fill="#9244FF"/>
+</g>
+<g id="Group 1">
+<path id="Vector_2" fill-rule="evenodd" clip-rule="evenodd" d="M0 4.95645C0 4.26237 0.562662 3.69971 1.25674 3.69971H8.32011C8.62558 3.69971 8.91854 3.82106 9.13454 4.03706L12.2301 7.13258C12.4461 7.34858 12.5674 7.64155 12.5674 7.94702V16.2671C12.5674 16.9612 12.0048 17.5239 11.3107 17.5239H1.25674C0.562663 17.5239 0 16.9612 0 16.2671L0 4.95645Z" fill="#9244FF"/>
+<path id="Vector_3" fill-rule="evenodd" clip-rule="evenodd" d="M8.49993 6.24995L8.49854 3.70508C8.79103 3.77563 8.92832 3.84852 9.13783 4.03875L10.7973 5.69122L12.2675 7.17241C12.483 7.42652 12.5564 7.6029 12.5701 7.99904L10.2499 7.99994C9.55583 7.99994 8.49993 6.94403 8.49993 6.24995Z" fill="#1C1427" fill-opacity="0.24"/>
+</g>
+</g>
+<rect x="0.25" y="0.25" width="15.5" height="15.5" rx="3.75" stroke="#9244FF" stroke-width="0.5"/>
+</g>
+<defs>
+<clipPath id="clip0_79_151">
+<rect width="16" height="16" rx="4" fill="white"/>
+</clipPath>
+</defs>
+</svg>

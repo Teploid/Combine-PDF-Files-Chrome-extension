@@ -1,0 +1,78 @@
+/* Combine PDF Files - Content Script Styles */
+
+/* CSS переменные для тем */
+:root {
+  --combine-button-border: #9244FF;
+  --combine-button-text: #9244FF;
+  --combine-button-icon: #9244FF;
+}
+
+/* Темная тема */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --combine-button-border: #B37DFF;
+    --combine-button-text: #B37DFF;
+    --combine-button-icon: #B37DFF;
+  }
+}
+
+/* Светлая тема */
+@media (prefers-color-scheme: light) {
+  :root {
+    --combine-button-border: #9244FF;
+    --combine-button-text: #9244FF;
+    --combine-button-icon: #9244FF;
+  }
+}
+
+#combine-pdf-button {
+  /* Указанные стили */
+  display: inline-flex;
+  height: 32px;
+  padding: 8px 16px 8px 8px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 1px solid var(--combine-button-border);
+  
+  /* Дополнительные стили */
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+  
+  /* Текст */
+  color: var(--combine-button-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  
+  /* Переходы */
+  transition: all 0.2s ease-in-out;
+}
+
+#combine-pdf-button svg {
+  width: 16px;
+  height: 16px;
+  color: var(--combine-button-icon);
+  flex-shrink: 0;
+}
+
+#combine-pdf-button span {
+  white-space: nowrap;
+}
+
+/* Hover эффекты */
+#combine-pdf-button:hover {
+  background: transparent;
+  border-color: var(--combine-button-border);
+  opacity: 0.8;
+}
+
+#combine-pdf-button:active {
+  background: transparent;
+  opacity: 0.6;
+}
+
